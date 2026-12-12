@@ -72,7 +72,9 @@ Prompt Master is a twelve-step photography workflow for AI image generation, bui
 
 完整原理、串联演示和实测数据在这里：
 
-[文章链接：X / 知乎，发布后补]
+[十二环总览（中文）](articles/twelve-rings-overview.zh.md) · [English version](articles/twelve-rings-overview.en.md)
+
+X / 知乎外链发布后补。
 
 图出问题时，可以先看 [翻车反查表](反查表.md)。先定位脱节的环，只改那一环。
 
