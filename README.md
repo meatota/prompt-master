@@ -1,3 +1,5 @@
+[中文](README.md) | [English](README.en.md)
+
 # Prompt Master · 摄影链路十二环
 
 **先定表达，再定光。**
