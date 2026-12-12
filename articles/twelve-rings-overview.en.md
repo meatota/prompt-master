@@ -172,5 +172,5 @@ All twelve rings do the same job: turn the order inside a photographer's head in
 
 Which ring do you get stuck on most? Face won't lock, clothing detail keeps vanishing, the light never sits right, or the series won't connect? Tell me in the comments — it'll help decide which ring gets taken apart first in the series.
 
-The method write-up and troubleshooting table live in the prompt-master repo on GitHub: https://github.com/Daroumm/prompt-master — the toolkit will be released there too when it's ready.
+The method write-up and troubleshooting table live in the prompt-master repo on GitHub: https://github.com/meatota/prompt-master — the toolkit will be released there too when it's ready.
 

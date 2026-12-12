@@ -72,7 +72,9 @@ The full reasoning, a worked example, and the measured data are in the article:
 
 [The Twelve Rings overview (English)](articles/twelve-rings-overview.en.md) · [中文版](articles/twelve-rings-overview.zh.md)
 
-X / Zhihu links to be added after publication.
+Zhihu (Chinese full text): https://zhuanlan.zhihu.com/p/2115076824690583394
+
+X daily thread: https://x.com/meatotaai
 
 When an image goes wrong, start with the [troubleshooting table](反查表.en.md). Find the ring that came loose and fix only that one.
 

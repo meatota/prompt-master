@@ -159,6 +159,6 @@
 
 你出图最常卡在哪一环？脸锁不住、服装丢细节、光不对，还是系列连不起来？评论区说说，我看看下一期先拆哪一环。
 
-方法文档和反查表放在 GitHub 的 prompt-master 仓库：https://github.com/Daroumm/prompt-master ，工具包做好了也在那里发。
+方法文档和反查表放在 GitHub 的 prompt-master 仓库：https://github.com/meatota/prompt-master ，工具包做好了也在那里发。
 
 作者：肉太多（@meatotaai），做 AI 出图方法与工具。
