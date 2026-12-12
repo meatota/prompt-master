@@ -117,17 +117,17 @@ Twelve decisions, assembled, are a complete prompt you can generate from directl
 
 Frame two, afternoon: change the scene, the action, and the light. Carry the anchors and the outfit over untouched, and the series connects. Run it the other way — let the model make frame one's decisions for you — and it will make them again for frame two, differently. That is the entire reason series fall apart.
 
-> Demo photo (morning) to be added.
+![Figure](images-en/demo-morning.png)
 
-*Figure 8. Demo, morning: low sun raking in from the left, backlight edging her hair.*
+*Figure 8. Demo, morning: market stalls running off to the left, soft early light on her and the sunflowers.*
 
-> Demo photo (afternoon) to be added.
+![Figure](images-en/demo-afternoon.png)
 
-*Figure 9. Demo, afternoon: anchors and outfit unchanged; only scene, action, and light move.*
+*Figure 9. Demo, afternoon: dappled light under the plane trees; anchors and outfit unchanged.*
 
-> Demo photo (dusk) to be added.
+![Figure](images-en/demo-dusk.png)
 
-*Figure 10. Demo, dusk: light and mood progress, same person, same dress.*
+*Figure 10. Demo, dusk: golden hour by the river and the old bridge, same person, same dress.*
 
 ## Recap: The Principle, the Measured Data, and the Troubleshooting Table
 
