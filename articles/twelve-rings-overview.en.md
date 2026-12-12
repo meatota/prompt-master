@@ -107,13 +107,13 @@ Order alone is abstract. Take the plainest brief there is — "a young woman buy
 5. **Performance**: she just picked her flowers and is turning with them, hearing the stall keeper say something, a smile just starting. One hand steadying the bouquet, one hand holding the woven bag, both feet flat and settled.
 6. **Composition**: the eye lands on the flowers and her face first; she sits right of frame, market depth running off to the left.
 7. **Lens Language**: standard range, slightly wide; camera at her eye level, a step and a half away; stalls behind her soft but still readable.
-8. **Lighting**: early sun raking in from the left, gentle backlight from the side, rim light on her hair, ambient bounce filling her face. In plain terms: light from behind and to the side, a bright edge on the hair, the face lit by reflected light so it doesn't go dead black.
+8. **Lighting**: soft early light falling on her and the sunflowers, her face evenly lit, a hint of rim light in her hair, the stalls running off to the left falling into shade. In plain terms: morning light isn't harsh yet — she stands in the light, the background drops back, and your eye lands on her face first.
 9. **Color**: warm; main colors off-white and sunflower yellow, supporting green from the stalls, saturation medium-low.
 10. **Post-Processing**: light grain, low sharpening, no skin smoothing.
 11. **Texture**: real skin texture kept, natural sheen in morning light; rough linen against soft petals.
 12. **Series Narrative**: frame one, morning. Afternoon and dusk follow — same person, same dress, light and mood progressing.
 
-Twelve decisions, assembled, are a complete prompt you can generate from directly. The point isn't the number of sentences. It's that every sentence has a source. Why does the light come from the left? Because it's morning. Why linen? Because the expression is lightness — put her in satin and it's a dinner party.
+Twelve decisions, assembled, are a complete prompt you can generate from directly. The point isn't the number of sentences. It's that every sentence has a source. Why is the light this soft? Because it's early morning, the sun not yet up. Why linen? Because the expression is lightness — put her in satin and it's a dinner party.
 
 Frame two, afternoon: change the scene, the action, and the light. Carry the anchors and the outfit over untouched, and the series connects. Run it the other way — let the model make frame one's decisions for you — and it will make them again for frame two, differently. That is the entire reason series fall apart.
 
