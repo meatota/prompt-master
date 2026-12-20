@@ -1,10 +1,10 @@
 [中文](README.md) | [English](README.en.md)
 
-# Prompt Master (Free Layer)
+# Prompt Master (Free Edition)
 
 ![Twelve Rings: decide the expression first, then the light](articles/images-en/cover.png)
 
-**Decide the expression first, then the light.** A one-line brief becomes a sectioned English image prompt through a twelve-step photography decision chain. What the client named is locked dead; what they did not name is filled from need and self-reported.
+**Decide the expression first, then the light.** A one-line brief becomes a sectioned English image prompt through a twelve-step photography decision chain. What the client named stays locked, word for word. What they did not name gets filled in, and every fill is reported.
 
 | Morning | Afternoon | Dusk |
 |---|---|---|
@@ -12,11 +12,11 @@
 
 Same expression, same person, only the light changes. That consistency is what the chain protects.
 
-## Hard numbers (measured, not polished)
+## Measured results (not polished)
 
-- Companion compiler mainline: **670 tests passing** (1 skipped, run 2026-12-20). Compiler code is not in the free layer; see Boundaries.
-- Frozen 20-brief exam: text conservation **63/65**, sampled image implementation **17/17** specified items, auto-delivery would-be 12/20. Blockers were fixed one by one and re-verified on fresh frozen sets; old scores are not passed off as new ones.
-- Compression blind test, 12 pairs / 48 images: stance stiffness **1.083 → 0.625**, specified items **96/96**, extra limbs 0/48.
+- Companion compiler mainline: **670 tests passing** (1 skipped, run 2026-12-20). Compiler code is not in the free edition; see Boundaries.
+- Frozen 20-brief exam: text conservation **63/65**, sampled image implementation **17/17** specified items, auto-delivery would have passed 12/20 at the time. Blockers were fixed one by one and re-verified on fresh frozen sets; old scores are not passed off as new ones.
+- Compression blind test, 12 pairs / 48 images: posed, standing-still feel **1.083 → 0.625**, specified items **96/96**, extra limbs 0/48.
 - Identity/style conflict set **34/40**, subset retest 8/8. We do not claim 40/40.
 - Full known limits: [free-toolkit/已知局限.md](free-toolkit/已知局限.md) (Chinese).
 
@@ -33,7 +33,9 @@ git clone https://github.com/meatota/prompt-master.git
 cd prompt-master && ./install.sh
 ```
 
-Then tell your agent: compile this brief with `prompt-master-twelve-rings`, then audit it with `prompt-master-audit`.
+Prerequisites: `npx` needs Node.js; `install.sh` needs `sh` on macOS/Linux and installs to `~/.agents/skills` by default — use `./install.sh ~/.claude/skills` for Claude Code or `./install.sh ~/.codex/skills` for Codex. No git? Download the ZIP from the repo's **Code** menu, unzip, and run `./install.sh` inside. Then tell your agent: compile this brief with `prompt-master-twelve-rings`, then audit it with `prompt-master-audit`.
+
+**No agent?** Paste the writer template into any chat model, then send your brief. Full steps, first-run acceptance checks, and FAQ: [QUICKSTART.en.md](QUICKSTART.en.md). Works fully offline after download; no account, no API key.
 
 The two skills hand off through a fixed YAML contract ([example](skills/prompt-master-twelve-rings/contract/handoff-contract.yaml)): the writer registers locked items and self-reported completions; the audit checks conservation, contradictions, and the delivery decision item by item.
 
@@ -45,11 +47,12 @@ The two skills hand off through a fixed YAML contract ([example](skills/prompt-m
 
 Method (Chinese): [free-toolkit/十二环方法.md](free-toolkit/十二环方法.md); 14 worked examples: [free-toolkit/examples/](free-toolkit/examples/README.md); writer template: [free-toolkit/写手提示词模板.md](free-toolkit/写手提示词模板.md); long-form article: [articles/twelve-rings-overview.en.md](articles/twelve-rings-overview.en.md).
 
-## Boundaries: what the free layer includes
+## Boundaries: what the free edition includes
 
 - **Includes:** the twelve-rings method, two skills, the YAML handoff contract, writer prompt template, 14 examples, known limits.
 - **Excludes:** compiler code, lexicons, model weights, paid content. The compiler product is provided separately; the free layer works with any model you already have.
 - Prompts only; no image generation. Your own image tool renders from the prompt.
+- Image feels off? Check the [troubleshooting table](troubleshooting.en.md) and change only the ring that slipped.
 
 ## License and credit
 

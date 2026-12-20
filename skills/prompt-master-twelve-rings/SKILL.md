@@ -10,7 +10,7 @@ Decide the expression first, then the light. （先定表达，再定光。）
 
 ## Core boundary
 
-- Items the client named are locked dead: never drop, rename, or "improve" them.
+- Items the client named are locked: never drop, rename, or "improve" them.
 - Gaps the client did not name may be filled from need, and every fill must be
   self-reported as a revocable completion.
 - Output prompts only. This skill does not generate images.
@@ -53,9 +53,10 @@ Decide the expression first, then the light. （先定表达，再定光。）
 - A single protagonist is the default; background people may exist only
   down-weighted. If the client said "only one person in frame", that is locked.
 
-## References in this repository
+## Bundled references (travel with this skill)
 
-- Method (Chinese): `../../free-toolkit/十二环方法.md`
-- Writer template: `../../free-toolkit/写手提示词模板.md`
-- 14 worked examples: `../../free-toolkit/examples/`
-- Known limits: `../../free-toolkit/已知局限.md`
+- Worked example, one brief through all twelve rings: `references/worked-example-cafe.md`
+- Full method (Chinese): `references/method-zh.md`
+- Writer template for paste-into-any-model use (Chinese): `references/writer-template-zh.md`
+
+In the source repository you will also find 14 worked examples and the known-limits list under `free-toolkit/`; the skill does not depend on them.

@@ -1,18 +1,18 @@
 # Decide the Expression First, Then the Light: The Twelve-Ring Photography Chain for AI Images
 
-![Figure](images-en/cover.png)
+![Figure 1. The twelve-ring photography chain: decide the expression first, then the light.](images-en/cover.png)
 
 *Figure 1. The twelve-ring photography chain: decide the expression first, then the light.*
 
 One image looks great. Then you try to make a series, and it falls apart. The face changes from frame to frame. You tweak the outfit color and the background and lighting shift with it. You described the clothing in detail, and what comes out is only a rough idea of it. I hit this so many times that I started going back through the failed frames one by one. The problem was rarely that the model wasn't strong enough. Most of the time, I was writing the prompt in the wrong order.
 
-![Figure](images-en/three-failures.png)
+![Figure 2. The three failures I kept hitting: the face drifts, one change moves everything, clothing detail disappears.](images-en/three-failures.png)
 
 *Figure 2. The three failures I kept hitting: the face drifts, one change moves everything, clothing detail disappears.*
 
-First, a few habits I tested that basically don't work. Stacking names — directors, photographers, style tags. The image changes, sure, but you have no idea which word did it, and the next frame drifts. Stacking gear is the same: camera, lens, film stock, a whole string of it, and deleting the lot barely changes the picture. What actually matters is where the light comes from and how the colors are paired. Quality words are worse. 8k, masterpiece, ultra-detailed — the more you add, the oilier and faker it gets. And then there are emotion-only prompts: melancholy, high-end, atmospheric, with nothing about what she's actually doing. You get a person standing still, holding a facial expression.
+First, a few habits I tested that basically don't work. Stacking names: directors, photographers, style tags. The image changes, sure, but you have no idea which word did it, and the next frame drifts. Stacking gear is the same. Camera, lens, film stock, a whole string of it, and deleting the lot barely changes the picture. What matters is where the light comes from and how the colors are paired. Quality words are worse: 8k, masterpiece, ultra-detailed. The more you add, the oilier it gets. Then there are emotion-only prompts. Melancholy, high-end, atmospheric, nothing about what she's actually doing. You get a person standing still, holding a facial expression.
 
-So now I write in reverse: **decide the expression first, then decide the light.** Work out what the image is supposed to say and what situation the person is in. Then decide the technical stuff — lighting, color, composition. Get the order right and every step has a reason. Get it wrong and every step is a guess, and the guesses come out different in every frame. Of course the series doesn't hold together.
+So now I write in reverse: **decide the expression first, then decide the light.** Work out what the image is supposed to say and what situation the person is in. Then decide the technical stuff — lighting, color, composition. Get the order right and every step has a reason. Get it wrong and every step is a guess, different in every frame. Of course the series falls apart.
 
 I call this order the photography chain. Twelve rings: Expression, Viewer Position, Casting, Scene / Outfit / Props, Performance, Composition, Lens Language, Lighting, Color, Post-Processing, Texture, Series Narrative. It looks like a lot of names, but it's just the order a photographer thinks in before pressing the shutter, written down ring by ring. Each ring hands over one checkable thing, and what one ring produces is exactly what the next ring needs. I'll call that thing the ring's deliverable.
 
@@ -20,13 +20,13 @@ That's what separates this from a bag of prompt tricks. Tricks can be picked and
 
 Here's what each ring hands over. Expression: one sentence. Viewer Position: where the viewer stands. Casting: a casting card. Scene / Outfit / Props: an element list. Performance: a situation sentence plus the action. Composition: where the eye lands first. Lens Language: the sense of distance. Lighting: the reason for the light. Color: a color decision. Post-Processing: a finishing level. Texture: where the texture lands. Series Narrative: the through-line of the set. What each one means, and why it sits where it sits, comes next, in four groups.
 
-![Figure](images-en/structure-twelve-rings.png)
+![Figure 3. The twelve rings at a glance: four groups, twelve rings, one deliverable each.](images-en/structure-twelve-rings.png)
 
 *Figure 3. The twelve rings at a glance: four groups, twelve rings, one deliverable each.*
 
 ## Set the Expression: What You're Shooting Before How You'll Shoot It
 
-![Figure](images-en/section-expression.png)
+![Figure 4. Group one, Set the Expression: answer what you're shooting before how you'll shoot it.](images-en/section-expression.png)
 
 *Figure 4. Group one, Set the Expression: answer what you're shooting before how you'll shoot it.*
 
@@ -42,7 +42,7 @@ When these two rings go wrong, the symptoms are easy to spot. The image looks go
 
 ## Set the Person: Faces That Drift and Clothes That Lose Detail Live in This Group
 
-![Figure](images-en/section-person.png)
+![Figure 5. Group two, Set the Person: lock identity, outfit, and situation.](images-en/section-person.png)
 
 *Figure 5. Group two, Set the Person: lock identity, outfit, and situation.*
 
@@ -64,7 +64,7 @@ I know this group's failures by heart: drifting face, oversized head, lost cloth
 
 ## Set the Frame: Composition and Lens Both Follow from the Expression
 
-![Figure](images-en/section-frame.png)
+![Figure 6. Group three, Set the Frame: composition and lens are derived, not templated.](images-en/section-frame.png)
 
 *Figure 6. Group three, Set the Frame: composition and lens are derived, not templated.*
 
@@ -80,7 +80,7 @@ Dead frame, posed feel, strange proportions, wrong aspect: check this group. Fir
 
 ## Set the Light, Color, and Finish: Light and Color Are Answers, Not Parameters
 
-![Figure](images-en/section-light-color.png)
+![Figure 7. Group four, Set the Light, Color, and Finish: light and color are answers, not parameters.](images-en/section-light-color.png)
 
 *Figure 7. Group four, Set the Light, Color, and Finish: light and color are answers, not parameters.*
 
@@ -98,7 +98,7 @@ When this group goes wrong — shiny face, dirty image, muddy color, a set that 
 
 ## Worked Example: One Brief Through Twelve Rings
 
-Order alone is abstract. Take the plainest brief there is — "a young woman buying flowers at a morning market" — and walk it through. Hand that sentence to a model as-is and you'll likely get a posed shot: random face, random outfit, random market. Run it through the twelve rings and each ring adds one decision:
+Order alone is abstract, so take a plain brief: "a young woman buying flowers at a morning market." Hand that sentence to a model as-is and you will likely get a posed shot. Random face, random outfit, random market. Run it through the twelve rings and each ring adds one decision:
 
 1. **Expression**: the lightness of a day just beginning.
 2. **Viewer Position**: participant, like someone who came to the market with her.
@@ -113,25 +113,25 @@ Order alone is abstract. Take the plainest brief there is — "a young woman buy
 11. **Texture**: real skin texture kept, natural sheen in morning light; rough linen against soft petals.
 12. **Series Narrative**: frame one, morning. Afternoon and dusk follow — same person, same dress, light and mood progressing.
 
-Twelve decisions, assembled, are a complete prompt you can generate from directly. The point isn't the number of sentences. It's that every sentence has a source. Why is the light this soft? Because it's early morning, the sun not yet up. Why linen? Because the expression is lightness — put her in satin and it's a dinner party.
+Put the twelve decisions together and you have a prompt you can generate from. The point is not the sentence count. Every sentence has a source. Why is the light this soft? Early morning, sun not yet up. Why linen? The expression is lightness. Put her in satin and it turns into a dinner party.
 
 Frame two, afternoon: change the scene, the action, and the light. Carry the anchors and the outfit over untouched, and the series connects. Run it the other way — let the model make frame one's decisions for you — and it will make them again for frame two, differently. That is the entire reason series fall apart.
 
-![Figure](images-en/demo-morning.png)
+![Figure 8. Demo, morning: market stalls running off to the left, soft early light on her and the sunflowers.](images-en/demo-morning.png)
 
 *Figure 8. Demo, morning: market stalls running off to the left, soft early light on her and the sunflowers.*
 
-![Figure](images-en/demo-afternoon.png)
+![Figure 9. Demo, afternoon: dappled light under the plane trees; anchors and outfit unchanged.](images-en/demo-afternoon.png)
 
 *Figure 9. Demo, afternoon: dappled light under the plane trees; anchors and outfit unchanged.*
 
-![Figure](images-en/demo-dusk.png)
+![Figure 10. Demo, dusk: golden hour by the river and the old bridge, same person, same dress.](images-en/demo-dusk.png)
 
 *Figure 10. Demo, dusk: golden hour by the river and the old bridge, same person, same dress.*
 
 ## Recap: The Principle, the Measured Data, and the Troubleshooting Table
 
-The principle fits in one sentence: every ring's decision is derived from the ring before it, so the order can't be reversed, and when an image feels off you walk back up the chain to find where it came loose. Get the expression wrong and everything downstream is wrong. Get it right and light, color, and composition have answers waiting — no guessing at a parameter table.
+The principle fits in one sentence: each ring's decision comes from the ring before it, so the order can't be reversed. When an image feels off, walk back up the chain and find where it came loose. Get the expression wrong and everything downstream is wrong. Get it right and light, color, and composition mostly answer themselves.
 
 This method wasn't thought up at a desk. It was measured. The numbers came up along the way; here they are in one place so you can check your own work against them:
 
@@ -139,15 +139,15 @@ This method wasn't thought up at a desk. It was measured. The numbers came up al
 - Anchor only one person in a two-person shot and the second person drifts — on my pipeline, every time. We measured it once: the second person was in the prompt as a name, with no identity anchors.
 - Leave the brief unspecified and the model decides for you. One brief left outfit, scene, and lighting open, and the model filled in 17 decisions on its own.
 - Ask for portrait, get landscape. Brief and prompt both said portrait, twice, and both outputs came out landscape. On my pipeline, aspect follows the reference image's proportions.
-- When identity and style conflict, which wins? We built 40 conflict questions to test exactly that. The most recent full run scored 34/40. After fixing the misses, we retested 8 of them: 8/8. That 8/8 is a subset, not 40/40, and I won't pass off an extrapolated number as a score.
+- When identity and style conflict, which wins? We built 40 conflict questions to test exactly that. At the time: 34/40 on the full set. After fixing the misses, 8 retested questions came back 8/8. That is a subset result, not 40/40. The integrated pipeline retest scored 29/40, and that loss is still being worked on. I won't report an extrapolated number as a score.
 
-The method works, and its limits are clear: it guarantees order and completeness, not that every frame is a keeper. What's left is generating candidates and culling them — drawing lots and picking the winner — and nobody gets to skip that part.
+The method works, within limits. It keeps the order straight and stops you dropping things. It does not make every frame a keeper. Generating candidates and culling them is still on you. Nobody skips that part.
 
-A companion toolkit is in the works: method plus tools, not tied to any single model. It ships when it's ready. This piece is about the principle and the data. You don't need to wait for the tool — take the twelve rings in order and run a round yourself, today.
+The free toolkit is already in the repo, and it is not tied to any single model. This piece covers the principle and the data. To try it, follow the QUICKSTART in the repo and run one brief through.
 
 Keep the troubleshooting table where you can see it:
 
-![Figure](images-en/reverse-check.png)
+![Figure 11. Troubleshooting card: find the ring that came loose, fix only that one.](images-en/reverse-check.png)
 
 *Figure 11. Troubleshooting card: find the ring that came loose, fix only that one.*
 
@@ -158,7 +158,7 @@ Keep the troubleshooting table where you can see it:
 | Face drifts, series swaps people | Casting: did the anchors go into every frame, word for word? |
 | Head too big, proportions strange | Casting reference a tight face crop? Composition proportion words pushed too far? |
 | Clothing detail lost, different every frame | Element list: were all four clothing items written in full? |
-| Dead expression, posed feel | Performance: was there a situation sentence? |
+| Expression feels flat, posed | Performance: was there a situation sentence? |
 | Asked portrait, got landscape | Composition: what proportions is the reference image? |
 | Shiny face, dirty image | Lighting: ask whether the expression wants this light before changing it |
 | Colors melted into one blob | Color: main/supporting proportions, outfit checked against background |
@@ -168,9 +168,11 @@ The beginner exercise is simple. Take a one-sentence brief — a guy on a roofto
 
 ## Closing
 
-All twelve rings do the same job: turn the order inside a photographer's head into an order a model can execute. Decide the expression first, then the light, and let the rest follow down the chain.
+All twelve rings do one job: turn the order inside a photographer's head into an order a model can execute. Decide the expression first, then the light. The rest follows.
 
-Which ring do you get stuck on most? Face won't lock, clothing detail keeps vanishing, the light never sits right, or the series won't connect? Tell me in the comments — it'll help decide which ring gets taken apart first in the series.
+Which ring do you get stuck on most? Face won't lock, clothing detail keeps vanishing, the light never sits right, or the series won't connect? Change only that one ring, then run the comparison again.
 
-The method write-up and troubleshooting table live in the prompt-master repo on GitHub: https://github.com/meatota/prompt-master — the toolkit will be released there too when it's ready.
+The method write-up, troubleshooting table, and free toolkit live in the prompt-master repo on GitHub: https://github.com/meatota/prompt-master — download it and follow the QUICKSTART to run your first brief in five minutes.
+
+Author: 肉太多 (Meatota) — AI image-generation methods and tools.
 

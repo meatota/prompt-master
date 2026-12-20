@@ -48,3 +48,5 @@ Report three numbers separately, never merged:
 
 Exact means every specified item is satisfied. If one item misses, say which
 one missed; never present a near miss as exact.
+
+A copy-ready checklist ships with this skill: `references/audit-checklist.md`.
