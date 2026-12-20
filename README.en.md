@@ -58,7 +58,7 @@ Method (Chinese): [free-toolkit/十二环方法.md](free-toolkit/十二环方法
 ## Boundaries: what the free edition includes
 
 - **Includes:** the twelve-rings method, two skills, the YAML handoff contract, writer prompt template, 14 examples, known limits.
-- **Excludes:** compiler code, lexicons, model weights, paid content. The compiler product is provided separately; the free layer works with any model you already have.
+- **Excludes:** compiler code, lexicons, model weights, paid content. The compiler product is provided separately; the free edition works with any model you already have.
 - Prompts only; no image generation. Your own image tool renders from the prompt.
 - Image feels off? Check the [troubleshooting table](troubleshooting.en.md) and change only the ring that slipped.
 
