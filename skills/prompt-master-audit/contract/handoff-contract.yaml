@@ -1,0 +1,35 @@
+# Prompt Master handoff contract (free layer)
+# The writer fills this in; the audit skill checks it. Client-named items are
+# locked dead. Filled gaps are revocable completions and must self-report.
+brief:
+  source_text: "一个女生在咖啡馆等人。"
+  language: zh
+  aspect: vertical            # locked if the client named it
+locked:                       # client-named: never drop or reword
+  - source: "一个女生"
+    english: "one young woman"
+    ring: casting
+  - source: "咖啡馆"
+    english: "in a cafe"
+    ring: scene
+  - source: "等人"
+    english: "waiting for someone"
+    ring: performance
+headcount:
+  mode: single_protagonist    # background people allowed, down-weighted
+  subject_count: 1
+  onlooker_count: 0
+series_anchor: null           # for a series: expression/identity/outfit/palette
+completions:                  # filled gaps: source, scope, revocable
+  - item: "window-side table with an empty chair opposite"
+    source: "writer"
+    scope: "scene"
+    revocable: true
+final_prompt: |
+  One young woman in a cafe, waiting for someone, seated at a window-side
+  table with an empty chair opposite, gaze toward the entrance.
+negative_prompt: "extra limbs, extra fingers, deformed hands"
+audit:
+  conservation: "3/3"
+  decision: deliver           # deliver | warning | blocked
+  image_implementation: "not measured"

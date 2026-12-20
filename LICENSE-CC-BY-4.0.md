@@ -1,6 +1,6 @@
 # 方法许可：CC BY 4.0
 
-本仓库中的十二环方法与方法文档以
+本仓库中的十二环方法、方法文档与配图以
 [Creative Commons Attribution 4.0 International（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/)
 共享，著作权归大肉 darou 所有。
 
@@ -21,3 +21,5 @@
   https://creativecommons.org/licenses/by/4.0/legalcode
 - 本说明不是法律建议；如需法律意见请咨询律师。
 - 十二环方法本身不包含任何模型权重。
+- 未来发布的工具包代码将单独标注许可证，不在本许可范围内。
+- License text in Chinese; official English legal code: https://creativecommons.org/licenses/by/4.0/legalcode

@@ -1,0 +1,170 @@
+{
+  "_meta": {
+    "purpose": "手填十二环模板：每环填 zh（中文）与 en（英文），en 是最终执行提示词的正文；fields 按环模板列出，必填/提议字段都列在里面，空着不填的字段写手/编译器不补；单张时 R13 的 zh/en 留 null；无人物时 R3/R6 的 zh/en 留 null。",
+    "rings": {
+      "R1": "表达内容",
+      "R2": "观者位置",
+      "R3": "选角",
+      "R4": "场景/服装/道具",
+      "R5": "情境动机",
+      "R6": "模特表达",
+      "R7": "构图",
+      "R8": "镜头语言",
+      "R9": "布光",
+      "R10": "色彩",
+      "R11": "后期",
+      "R12": "质感呈现",
+      "R13": "组图叙事"
+    },
+    "usage": "手填十二环示例（对照《十二环方法》使用）；配套编译器未随本包发布，无命令行入口。",
+    "note": "锁定字段（简报里指定的服装颜色/材质、焦距等）en 里只写占位符 {{field_id}}，编译器拼装时填冻结值；zh 写中文原值。占位符清单见简报归一化后的锁定字段，跑一次 --writer stub 可在报告里看到。"
+  },
+  "rings": {
+    "R1": {
+      "zh": "这张想传达封面式的力量与优雅，一位女性直面镜头，红裙是唯一的宣言。",
+      "en": "This image conveys cover-story power and elegance: a woman faces the camera directly, her red dress the only statement.",
+      "origin": "user",
+      "fields": {
+        "statement": "封面式的力量与优雅",
+        "emotion_core": "力量、优雅"
+      }
+    },
+    "R2": {
+      "zh": "观者是在场者，站在她正前方，如同杂志读者直面封面人物。",
+      "en": "The viewer is present, standing directly in front of her, like a magazine reader facing the cover.",
+      "origin": "user",
+      "fields": {
+        "viewer_type": "在场者",
+        "viewer_position": "正前方平视"
+      }
+    },
+    "R3": {
+      "zh": "示例人物乙，气质高贵冷艳，青年，修长体型；面部骨骼以定妆参考为准，不改动。",
+      "en": "{{character_id}}, noble and cool temperament, young adult, slender build; facial bone structure follows the character reference card exactly, no alteration.",
+      "origin": "user",
+      "fields": {
+        "character_id": "示例人物乙",
+        "temperament": "高贵冷艳",
+        "age_band": "青年",
+        "body_type": "修长",
+        "bone.cheekbones": "以定妆参考为准，不改动",
+        "bone.chin": "以定妆参考为准，不改动",
+        "bone.face_ratio": "以定妆参考为准，不改动",
+        "bone.feature_proportion": "以定妆参考为准，不改动",
+        "bone.head_body_ratio": "以定妆参考为准，不改动"
+      }
+    },
+    "R4": {
+      "zh": "影棚纯色背景，人物居中。服装：正红缎面长裙，缎面材质，鱼尾收腰剪裁，露背与拖尾细节。无道具。",
+      "en": "Studio seamless backdrop, figure centered. Outfit — color: true red; material: satin; cut: fishtail with cinched waist; detail: open back and train. No props.",
+      "origin": "user",
+      "fields": {
+        "garment.color": "正红",
+        "garment.material": "缎面",
+        "garment.cut": "鱼尾收腰",
+        "garment.detail": "露背与拖尾",
+        "scene.foreground": "影棚地面",
+        "scene.midground": "人物居中站立",
+        "scene.background": "纯色背景",
+        "props": "无"
+      }
+    },
+    "R5": {
+      "zh": "拍摄间隙她侧身回眸，被快门声唤住，一个人在镜头前。",
+      "en": "Between shots she turns back over her shoulder, caught by the shutter sound, alone before the camera.",
+      "origin": "user",
+      "fields": {
+        "action": "侧身回眸",
+        "trigger": "快门声",
+        "company": "一个人"
+      }
+    },
+    "R6": {
+      "zh": "侧身回眸，眼神锐利，姿态挺拔，视线回望镜头。",
+      "en": "Turning back over her shoulder, sharp gaze, upright posture, gaze back toward the camera; exactly two arms and two legs, both arms and legs clearly visible and separated, five fingers each.",
+      "origin": "user",
+      "fields": {
+        "expression": "锐利",
+        "action": "侧身回眸站姿挺拔",
+        "gaze": "回望镜头"
+      }
+    },
+    "R7": {
+      "zh": "第一眼落在红色裙摆与回眸眼神；居中封面式布局；头顶与脚边留足边距。",
+      "en": "First glance falls on the red gown and her returning gaze; centered cover composition; generous margin above the head and below the feet.",
+      "origin": "user",
+      "fields": {
+        "first_glance": "红色裙摆与回眸眼神",
+        "layout": "居中封面式布局",
+        "margin": "头顶与脚边留足边距"
+      }
+    },
+    "R8": {
+      "zh": "平视机位，眼平高度，距离约四米，焦距 85mm，浅景深。",
+      "en": "Eye-level camera at eye height, about four meters away, shot on a {{camera_focal}} lens, shallow depth of field.",
+      "origin": "user",
+      "fields": {
+        "camera_position": "影棚平视机位",
+        "camera_height": "眼平高度",
+        "camera_distance": "约四米",
+        "focal_length": "{{camera_focal}}",
+        "depth_of_field": "浅景深"
+      }
+    },
+    "R9": {
+      "zh": "影棚硬光，轮廓光勾勒肩线与发丝，从侧后方打来，色温中性。",
+      "en": "Hard studio light, rim light tracing her shoulders and hair, from the back-side, neutral color.",
+      "origin": "user",
+      "fields": {
+        "light.source": "影棚灯",
+        "light.quality": "硬光",
+        "light.direction": "侧后方",
+        "light.color": "中性",
+        "visual_cause": "影棚轮廓光"
+      }
+    },
+    "R10": {
+      "zh": "彩色，中性色温，高饱和；主色七成纯色背景灰，红色占三成视觉锚。",
+      "en": "Color; neutral temperature, high saturation; main color ratio: seventy percent neutral grey backdrop, red as the visual anchor at thirty percent.",
+      "origin": "user",
+      "fields": {
+        "color_mode": "彩色",
+        "temperature": "中性",
+        "saturation": "高",
+        "main_color_ratio": "七成背景灰、红色三成视觉锚"
+      }
+    },
+    "R11": {
+      "zh": "无颗粒，无柔焦，强锐化，不磨皮。",
+      "en": "No grain, no soft focus, strong sharpening, no skin smoothing.",
+      "origin": "user",
+      "fields": {
+        "grain": "无",
+        "soft_focus": "无",
+        "sharpen": "强",
+        "skin_smoothing_negation": "不磨皮"
+      }
+    },
+    "R12": {
+      "zh": "皮肤按示例人物乙标准：浅暖细腻，湿润光泽无水滴，真实毛孔。Retain real microscopic pores and skin texture.",
+      "en": "Skin follows the character standard: fair light with a slight warm tone, fine texture, moist sheen, no water droplets. Retain real microscopic pores and skin texture.",
+      "origin": "user",
+      "fields": {
+        "skin.texture": "真实细腻毛孔",
+        "skin.blood": "自然血色",
+        "skin.moisture": "湿润光泽无水滴",
+        "skin.light_interaction": "真实光影过渡",
+        "skin_suffix": "Retain real microscopic pores and skin texture."
+      }
+    },
+    "R13": {
+      "zh": null,
+      "en": null,
+      "origin": "user",
+      "fields": {
+        "group_narrative": ""
+      }
+    }
+  },
+  "model_supplied": []
+}

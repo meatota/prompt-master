@@ -1,0 +1,170 @@
+{
+  "_meta": {
+    "purpose": "手填十二环模板：每环填 zh（中文）与 en（英文），en 是最终执行提示词的正文；fields 按环模板列出，必填/提议字段都列在里面，空着不填的字段写手/编译器不补；单张时 R13 的 zh/en 留 null；无人物时 R3/R6 的 zh/en 留 null。",
+    "rings": {
+      "R1": "表达内容",
+      "R2": "观者位置",
+      "R3": "选角",
+      "R4": "场景/服装/道具",
+      "R5": "情境动机",
+      "R6": "模特表达",
+      "R7": "构图",
+      "R8": "镜头语言",
+      "R9": "布光",
+      "R10": "色彩",
+      "R11": "后期",
+      "R12": "质感呈现",
+      "R13": "组图叙事"
+    },
+    "usage": "手填十二环示例（对照《十二环方法》使用）；配套编译器未随本包发布，无命令行入口。",
+    "note": "锁定字段（简报里指定的服装颜色/材质、焦距等）en 里只写占位符 {{field_id}}，编译器拼装时填冻结值；zh 写中文原值。占位符清单见简报归一化后的锁定字段，跑一次 --writer stub 可在报告里看到。"
+  },
+  "rings": {
+    "R1": {
+      "zh": "这张想传达深夜城市上空的自由与掌控感，一个人站在天台边缘，整座城市在她脚下。",
+      "en": "This image conveys freedom and command above the night city: a woman stands at the edge of a rooftop, the whole city below her.",
+      "origin": "user",
+      "fields": {
+        "statement": "深夜城市上空的自由与掌控感",
+        "emotion_core": "自由、冷静"
+      }
+    },
+    "R2": {
+      "zh": "观者是隐形见证者，站在天台另一端，与她保持一段安静的距离，平视她。",
+      "en": "The viewer is an invisible witness standing at the far end of the rooftop, keeping a quiet distance, at eye level with her.",
+      "origin": "user",
+      "fields": {
+        "viewer_type": "隐形见证者",
+        "viewer_position": "天台另一端平视"
+      }
+    },
+    "R3": {
+      "zh": "示例人物甲，气质冷峻利落，青年，修长体型；面部骨骼以定妆参考为准，不改动。",
+      "en": "{{character_id}}, cool and sharp temperament, young adult, slender build; facial bone structure follows the character reference card exactly, no alteration.",
+      "origin": "user",
+      "fields": {
+        "character_id": "示例人物甲",
+        "temperament": "冷峻利落",
+        "age_band": "青年",
+        "body_type": "修长",
+        "bone.cheekbones": "以定妆参考为准，不改动",
+        "bone.chin": "以定妆参考为准，不改动",
+        "bone.face_ratio": "以定妆参考为准，不改动",
+        "bone.feature_proportion": "以定妆参考为准，不改动",
+        "bone.head_body_ratio": "以定妆参考为准，不改动"
+      }
+    },
+    "R4": {
+      "zh": "前景是天台边缘与通风管道，中景是她站在栏杆旁，背景是霓虹天际线。服装：黑色机能风外套，尼龙机能面料，立体多口袋剪裁，反光条与拉链细节。道具：天台栏杆、远处霓虹招牌，各在帮表达城市感。",
+      "en": "Foreground: the rooftop edge and ventilation ducts; midground: her standing by the railing; background: the neon skyline. Outfit — color: black; material: nylon technical fabric; cut: structured multi-pocket; detail: reflective strips and zippers. Props: the rooftop railing and a distant neon sign, both serving the city mood.",
+      "origin": "user",
+      "fields": {
+        "garment.color": "黑",
+        "garment.material": "尼龙机能面料",
+        "garment.cut": "立体多口袋",
+        "garment.detail": "反光条与拉链",
+        "scene.foreground": "天台边缘与通风管道",
+        "scene.midground": "她站在栏杆旁",
+        "scene.background": "霓虹天际线",
+        "props": "天台栏杆、远处霓虹招牌"
+      }
+    },
+    "R5": {
+      "zh": "她登上天台透气，被整片城市灯火唤住，一个人待着。",
+      "en": "She came up to the rooftop for air, held by the city lights, alone.",
+      "origin": "user",
+      "fields": {
+        "action": "登上天台透气",
+        "trigger": "整片城市灯火",
+        "company": "一个人"
+      }
+    },
+    "R6": {
+      "zh": "表情冷静，站姿挺拔，视线落在远方天际线。",
+      "en": "Calm expression, upright posture, gaze resting on the distant skyline; exactly two arms and two legs, both arms and legs clearly visible and separated, five fingers each.",
+      "origin": "user",
+      "fields": {
+        "expression": "冷静",
+        "action": "站姿挺拔",
+        "gaze": "远方天际线"
+      }
+    },
+    "R7": {
+      "zh": "第一眼落在人物剪影与霓虹天际线；布局是人物压前景三分之一处，天空留白；头顶与脚边留足边距。",
+      "en": "First glance falls on her silhouette against the neon skyline; the figure holds the lower third of the frame with open sky above; generous margin above the head and below the feet.",
+      "origin": "user",
+      "fields": {
+        "first_glance": "人物剪影与霓虹天际线",
+        "layout": "人物压前景三分之一处、天空留白",
+        "margin": "头顶与脚边留足边距"
+      }
+    },
+    "R8": {
+      "zh": "低机位仰拍，机位低于人物腰部，距离约六米，焦距 24mm，深景深。",
+      "en": "Low-angle shot from below waist height, about six meters away, shot on a {{camera_focal}} lens, deep depth of field.",
+      "origin": "user",
+      "fields": {
+        "camera_position": "天台低机位仰拍",
+        "camera_height": "低于人物腰部",
+        "camera_distance": "约六米",
+        "focal_length": "{{camera_focal}}",
+        "depth_of_field": "深景深"
+      }
+    },
+    "R9": {
+      "zh": "光源是霓虹与月光，硬光，从身后与侧面打来，色温冷青；成因是霓虹招牌与城市光晕。",
+      "en": "Light source: neon signs and moonlight; hard light from behind and the side; cool cyan color. Visual cause: neon signage and the city's light haze.",
+      "origin": "user",
+      "fields": {
+        "light.source": "霓虹与月光",
+        "light.quality": "硬光",
+        "light.direction": "身后与侧面",
+        "light.color": "冷青",
+        "visual_cause": "霓虹招牌与城市光晕"
+      }
+    },
+    "R10": {
+      "zh": "彩色，冷青色温，高饱和；主色七成冷青蓝，霓虹粉青作点缀。",
+      "en": "Color; cool cyan temperature, high saturation; main color ratio: seventy percent cool cyan-blue, neon pink-cyan as accent.",
+      "origin": "user",
+      "fields": {
+        "color_mode": "彩色",
+        "temperature": "冷青",
+        "saturation": "高",
+        "main_color_ratio": "七成冷青蓝、霓虹粉青点缀"
+      }
+    },
+    "R11": {
+      "zh": "无颗粒，无柔焦，中等锐化，不磨皮。",
+      "en": "No film grain, no soft focus, medium sharpening, no skin smoothing.",
+      "origin": "user",
+      "fields": {
+        "grain": "无",
+        "soft_focus": "无",
+        "sharpen": "中等",
+        "skin_smoothing_negation": "不磨皮"
+      }
+    },
+    "R12": {
+      "zh": "皮肤按示例人物甲标准：冷白细腻，湿润光泽无水滴，真实毛孔与肌肤纹理。Retain real microscopic pores and skin texture.",
+      "en": "Skin follows the character standard: fair cold-white skin, delicate with a moist sheen, no water droplets, real microscopic pores and skin texture. Retain real microscopic pores and skin texture.",
+      "origin": "user",
+      "fields": {
+        "skin.texture": "真实细腻毛孔",
+        "skin.blood": "自然血色",
+        "skin.moisture": "湿润光泽无水滴",
+        "skin.light_interaction": "真实光影过渡",
+        "skin_suffix": "Retain real microscopic pores and skin texture."
+      }
+    },
+    "R13": {
+      "zh": null,
+      "en": null,
+      "origin": "user",
+      "fields": {
+        "group_narrative": ""
+      }
+    }
+  },
+  "model_supplied": []
+}

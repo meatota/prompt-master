@@ -1,0 +1,170 @@
+{
+  "_meta": {
+    "purpose": "手填十二环模板：每环填 zh（中文）与 en（英文），en 是最终执行提示词的正文；fields 按环模板列出，必填/提议字段都列在里面，空着不填的字段写手/编译器不补；单张时 R13 的 zh/en 留 null；无人物时 R3/R6 的 zh/en 留 null。",
+    "rings": {
+      "R1": "表达内容",
+      "R2": "观者位置",
+      "R3": "选角",
+      "R4": "场景/服装/道具",
+      "R5": "情境动机",
+      "R6": "模特表达",
+      "R7": "构图",
+      "R8": "镜头语言",
+      "R9": "布光",
+      "R10": "色彩",
+      "R11": "后期",
+      "R12": "质感呈现",
+      "R13": "组图叙事"
+    },
+    "usage": "手填十二环示例（对照《十二环方法》使用）；配套编译器未随本包发布，无命令行入口。",
+    "note": "锁定字段（简报里指定的服装颜色/材质、焦距等）en 里只写占位符 {{field_id}}，编译器拼装时填冻结值；zh 写中文原值。占位符清单见简报归一化后的锁定字段，跑一次 --writer stub 可在报告里看到。"
+  },
+  "rings": {
+    "R1": {
+      "zh": "这张想传达清晨山湖的寂静与辽阔，雾还没散，湖面刚醒。",
+      "en": "This image conveys the silence and vastness of a mountain lake at dawn, mist still hanging, the water just waking.",
+      "origin": "user",
+      "fields": {
+        "statement": "清晨山湖的寂静与辽阔",
+        "emotion_core": "寂静、辽阔"
+      }
+    },
+    "R2": {
+      "zh": "观者是隐形见证者，站在湖岸平视远山，与景色保持距离。",
+      "en": "The viewer is an invisible witness standing on the lakeshore, looking across at the far mountains, keeping a distance from the scene.",
+      "origin": "user",
+      "fields": {
+        "viewer_type": "隐形见证者",
+        "viewer_position": "湖岸平视远山"
+      }
+    },
+    "R3": {
+      "zh": null,
+      "en": null,
+      "origin": "user",
+      "fields": {
+        "character_id": "",
+        "temperament": "",
+        "age_band": "",
+        "body_type": "",
+        "bone.cheekbones": "",
+        "bone.chin": "",
+        "bone.face_ratio": "",
+        "bone.feature_proportion": "",
+        "bone.head_body_ratio": ""
+      }
+    },
+    "R4": {
+      "zh": "前景湖岸芦苇，中景薄雾水面，背景层叠远山；道具：湖边木船、雾。",
+      "en": "Foreground: reeds on the lakeshore; midground: mist over the water; background: layered mountains. Props: a wooden boat by the shore, the mist itself.",
+      "origin": "user",
+      "fields": {
+        "garment.color": "",
+        "garment.material": "",
+        "garment.cut": "",
+        "garment.detail": "",
+        "scene.foreground": "湖岸芦苇",
+        "scene.midground": "薄雾水面",
+        "scene.background": "层叠远山",
+        "props": "湖边木船、雾"
+      }
+    },
+    "R5": {
+      "zh": "薄雾在水面缓慢流动，被日出前的第一缕光唤醒，无人物。",
+      "en": "Mist drifts slowly over the water, woken by the first light before sunrise; no people.",
+      "origin": "user",
+      "fields": {
+        "action": "薄雾流动",
+        "trigger": "日出前的第一缕光",
+        "company": "无"
+      }
+    },
+    "R6": {
+      "zh": null,
+      "en": null,
+      "origin": "user",
+      "fields": {
+        "expression": "",
+        "action": "",
+        "gaze": ""
+      }
+    },
+    "R7": {
+      "zh": "第一眼落在雾中山影；横幅开阔布局，上下留白；画面边缘留足边距。",
+      "en": "First glance falls on the mountain silhouette in the mist; wide open composition with space above and below; generous margin at the edges.",
+      "origin": "user",
+      "fields": {
+        "first_glance": "雾中山影",
+        "layout": "横幅开阔布局、上下留白",
+        "margin": "画面边缘留足边距"
+      }
+    },
+    "R8": {
+      "zh": "远景，机位湖岸平视，距离远，焦距 35mm，深景深。",
+      "en": "Distant view, camera at eye level on the lakeshore, far away, shot on a {{camera_focal}} lens, deep depth of field.",
+      "origin": "user",
+      "fields": {
+        "camera_position": "湖岸平视机位",
+        "camera_height": "眼平高度",
+        "camera_distance": "远",
+        "focal_length": "{{camera_focal}}",
+        "depth_of_field": "深景深"
+      }
+    },
+    "R9": {
+      "zh": "清晨柔光，雾气漫射，从东侧打来，色温冷青微暖。",
+      "en": "Soft dawn light diffused through mist, from the east, cool cyan with a touch of warmth.",
+      "origin": "user",
+      "fields": {
+        "light.source": "清晨日光",
+        "light.quality": "柔光漫射",
+        "light.direction": "东侧",
+        "light.color": "冷青微暖",
+        "visual_cause": "雾气漫射"
+      }
+    },
+    "R10": {
+      "zh": "彩色，冷青色温，低饱和；主色七成青灰蓝。",
+      "en": "Color; cool cyan temperature, low saturation; main color ratio: seventy percent blue-grey.",
+      "origin": "user",
+      "fields": {
+        "color_mode": "彩色",
+        "temperature": "冷青",
+        "saturation": "低",
+        "main_color_ratio": "七成青灰蓝"
+      }
+    },
+    "R11": {
+      "zh": "轻微颗粒，无柔焦，轻微锐化，不磨皮。",
+      "en": "Light film grain, no soft focus, light sharpening, no skin smoothing.",
+      "origin": "user",
+      "fields": {
+        "grain": "轻微",
+        "soft_focus": "无",
+        "sharpen": "轻微",
+        "skin_smoothing_negation": "不磨皮"
+      }
+    },
+    "R12": {
+      "zh": "质感是水面薄雾与远山层次，空气里有湿度，没有人物皮肤。",
+      "en": "Texture is thin mist on the water and layered mountains, humidity in the air; no human skin in frame.",
+      "origin": "user",
+      "fields": {
+        "skin.texture": "",
+        "skin.blood": "",
+        "skin.moisture": "",
+        "skin.light_interaction": "",
+        "skin_suffix": ""
+      }
+    },
+    "R13": {
+      "zh": null,
+      "en": null,
+      "origin": "user",
+      "fields": {
+        "group_narrative": ""
+      }
+    }
+  },
+  "model_supplied": []
+}
