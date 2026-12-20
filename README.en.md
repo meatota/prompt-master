@@ -4,7 +4,15 @@
 
 ![Twelve Rings: decide the expression first, then the light](articles/images-en/cover.png)
 
-**Decide the expression first, then the light.** A one-line brief becomes a sectioned English image prompt through a twelve-step photography decision chain. What the client named stays locked, word for word. What they did not name gets filled in, and every fill is reported.
+**Say what picture you want in one sentence. This turns it into a prompt your AI image tool can actually follow.**
+
+For anyone generating images with AI: one image looks great, then a series falls apart. The face changes every frame, outfit details vanish, fixing one thing moves everything else. That is the problem this project solves.
+
+- **You put in**: one plain sentence, like "one young woman waiting for someone in a cafe, vertical."
+- **You get back**: a finished English prompt for your image tool, plus a checklist showing whether anything you asked for was changed, and what decisions were filled in for you.
+- **How this differs from a prompt collection**: a collection gives you ready-made sentences to copy, and they stop working when the subject changes. This gives you an order for writing prompts that works on any subject. What you named stays word for word. What you did not name gets filled in, and every fill is reported, never silent.
+
+The method is called the Twelve-Ring Photography Chain. Its rule: **decide the expression first, then the light** — work out what the image should say before touching lighting, composition, or any other technical choice. Details below.
 
 | Morning | Afternoon | Dusk |
 |---|---|---|
