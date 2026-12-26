@@ -63,6 +63,126 @@ This section protects the data of whoever runs this skill. It outranks every opt
 
 ---
 
+## 使用方法 · How to use
+
+### 中文
+
+**适用场景**
+
+- 多个 AI 助手协作，额度掉得快，推进却没同比例变快。
+- 定时任务、提醒、盯守越攒越多，说不清哪些还在跑、为什么跑。
+- 想停重复巡检，又怕停错保命机制、断了沟通。
+- 想把优化结果做成脱敏前后对比，对内复盘或对外分享。
+
+**不适用**
+
+- 单个 AI、没有定时任务或后台盯守的场景：没有可盘点的对象，直接正常对话即可。
+- 需要实时监控的生产系统（告警、故障检测）：那是工程监控问题，不用本 skill 降频。
+- 想绕过平台额度限制、批量注册或违规调用：本 skill 只减少自家浪费，不碰平台规则。
+
+**安装（二选一）**
+
+1. **装成 skill**：把本文件 `SKILL.md` 复制到你的 skills 目录（例如 `~/workspace/custom-skills/multi-agent-polling-audit/SKILL.md`，或你的 AI 工具约定的 skills 路径），新建文件夹、保持文件名不变。装好后在对话里直接说触发句即可。
+2. **不装，直接用**：把文末「自查提示词」整段复制，发给你的 AI 助手，效果相同；只是每次要重新粘贴。
+
+**触发说法示例**
+
+- 「帮我自查一下后台定时任务，哪些是重复巡检，哪些必须保留。」
+- 「额度掉得太快，盘点一下所有提醒和盯守，算每天触发多少次。」
+- 「停掉没用的巡检，改成有变化才发短卡，先给我清单确认再动手。」
+
+**运行流程：你会依次看到什么**
+
+1. **只读盘点清单**：全部定时任务、提醒、盯守和常驻进程列表，含频率、状态、最近结果、结束条件是否缺失。这一步不改任何东西。
+2. **触发次数表**：每项换算成次/天（每 10 分钟 = 144 次/天），分平台分范围统计，交集标注不可相加。
+3. **分类建议**：每项归入重复巡检 / 保命看门狗 / 必要业务 / 空转进程 / 已过期，并给出停、降频或保留的建议和理由。
+4. **等你确认**：助手停下来等你拍板。你可以只批准一部分，或改频率、改保留名单。
+5. **可逆执行**：按批准清单逐项暂停（不删除）、备份配置、停空转进程前核队列，每项登记恢复方法。
+6. **前后对比报告**：指标、优化前、优化后、变化、统计口径一张表；估算与实测分开标注。
+
+**需要你确认的节点**
+
+- 盘点范围：允许访问哪些平台和任务列表（没确认的不碰）。
+- 分类结果：哪些停、哪些降频、哪些保留。
+- 每项实际改动：暂停任务、改配置、停进程逐项批准，不打包授权。
+- 改权限、付费、对外发布、删档：四件事永远单独确认。
+
+**如何叫停与回滚**
+
+- 任何时候说「停」即可，助手立即停下，已做的改动按登记回滚。
+- 恢复被暂停的任务：在对应平台的任务列表里把状态改回启用；或让助手按执行登记逐项恢复原频率。
+- 配置备份位置在执行登记里写明（原文件旁的备份文件或指定备份目录），恢复就是把备份拷回原位。
+- 因为全部是暂停不删除，回滚不需要重建任务，历史记录都在。
+
+**数据安全提醒**
+
+本 skill 只读盘点先行，不读不传密钥、密码和私人文件，报告一律脱敏；所有改动可逆、需你确认，详见开头安全边界。
+
+**常见问题**
+
+- **没权限怎么办？** 助手只能盘点它实际能访问的任务和记录；访问不到的平台如实标注「未盘点」，不猜数字。你可以手动把任务列表截图或导出文本发给它补充。
+- **数字口径怎么看？** 「触发次数减少 95%」是调度次数口径，不等于额度省 95%：一次空查和一次复杂任务消耗不同。报告里估算、实测、单次记录、样本量都会分开标注，看到百分比先看口径列。
+
+### English
+
+**When it fits**
+
+- Several AI assistants collaborate and budget drains faster than progress.
+- Scheduled jobs, reminders, and watchers have piled up; nobody can say what still runs or why.
+- You want to stop duplicate polling without killing safety mechanisms or going dark.
+- You want a redacted before/after comparison for a retro or a public write-up.
+
+**When it does not fit**
+
+- A single AI with no scheduled jobs or watchers: nothing to audit, just talk to it.
+- Real-time production monitoring (alerts, fault detection): that is an engineering monitoring problem; do not use this skill to slow it down.
+- Circumventing platform quota limits or policy: this skill only cuts your own waste.
+
+**Install (either way)**
+
+1. **As a skill**: copy this `SKILL.md` into your skills directory (for example `~/workspace/custom-skills/multi-agent-polling-audit/SKILL.md`, or wherever your AI tool expects skills), in its own folder, filename unchanged. Then just say a trigger phrase in chat.
+2. **No install**: copy the self-audit prompt at the end of this file and paste it to your AI assistant. Same effect; you just re-paste each time.
+
+**Trigger phrases**
+
+- "Audit my background scheduled jobs: which are duplicate polling, which must stay?"
+- "Budget is draining too fast. Inventory every reminder and watcher and count triggers per day."
+- "Stop the useless polling and switch to change-only handoff cards. Show me the list first and wait for my OK."
+
+**What you will see, step by step**
+
+1. **Read-only inventory**: every scheduled job, reminder, watcher, and resident process, with cadence, status, latest result, and missing end conditions flagged. Nothing changes in this step.
+2. **Trigger-count table**: each item converted to triggers/day (every 10 minutes = 144/day), grouped by platform and scope, overlaps marked non-additive.
+3. **Classification**: each item labeled duplicate polling / safety watchdog / necessary business / idle process / expired, with a stop, slow-down, or keep recommendation and the reason.
+4. **Your confirmation**: the assistant stops and waits. Approve part of the list, change cadences, or edit the keep-list.
+5. **Reversible execution**: pause (never delete) approved items, back up configs, verify queues before stopping idle processes, log how to restore each change.
+6. **Before/after report**: one table of metric, before, after, change, and scope; estimates and measurements labeled separately.
+
+**Points where your confirmation is required**
+
+- Audit scope: which platforms and job lists may be accessed. Unconfirmed scope is untouched.
+- Classification: what stops, what slows down, what stays.
+- Each actual change: pausing a job, editing a config, stopping a process — approved item by item, never as a bundle.
+- Permission changes, spending, external publishing, deletion: always confirmed separately.
+
+**How to stop and roll back**
+
+- Say "stop" at any time. The assistant halts immediately and rolls back completed changes from its log.
+- To restore a paused job: re-enable it in that platform's job list, or ask the assistant to restore original cadences item by item from the execution log.
+- Config backup locations are recorded in the execution log (a backup file beside the original, or a named backup folder). Restoring means copying the backup back.
+- Because everything is paused, not deleted, rollback never requires rebuilding jobs; history stays intact.
+
+**Data-safety reminder**
+
+Read-only inventory first; secrets, passwords, and private files are never read or transmitted; reports are redacted; every change is reversible and needs your confirmation. See the safety section at the top.
+
+**FAQ**
+
+- **What if the assistant lacks access?** It can only audit jobs and records it can actually reach. Inaccessible platforms are marked "not audited" — no guessed numbers. You can supplement with a screenshot or exported text of the job list.
+- **How do I read the numbers?** "95% fewer triggers" is a scheduling count, not 95% budget saved: an empty check and a complex task cost differently. Estimates, measurements, single observations, and sample sizes are labeled separately — check the scope column before quoting any percentage.
+
+---
+
 ## 何时用 · When to use
 
 - 多个 AI 助手协作，额度掉得快但推进速度对不上。
